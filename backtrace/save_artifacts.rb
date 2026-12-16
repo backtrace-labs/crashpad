@@ -59,7 +59,7 @@ def gather_include_files dir = include_dir
         end
 
         if OPTIONS[:android_arch]
-            dirs = %w(curl openssl)
+            dirs = %w(openssl)
                 .map{ "#{_1}-#{OPTIONS[:android_arch]}" }
                 .map{ "third_party/openssl-android-binary/#{_1}" }
             dirs.each do |d|

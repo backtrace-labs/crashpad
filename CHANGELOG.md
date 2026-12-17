@@ -8,7 +8,6 @@ Improvements
 
 Note
 - Android: Uploads to Backtrace-hosted endpoints are not affected. The bundled OpenSSL is now a TLS 1.2 / 1.3 client build without legacy algorithms, a self-hosted server can no longer be reached if it presents a DSA or SHA-1-signed certificate, or only offers Camellia, ARIA, SEED or IDEA cipher suites.
-- Android: The distribution zip no longer contains curl headers. Crashpad does not use curl on Android, and no curl library was ever shipped with them.
 
 Bugfixes
 - Android, and any build that selects the socket HTTP transport (`CRASHPAD_HTTPS_TRANSPORT=OPENSSL` or `NONE`): minidump uploads now send a `Host` header (the URL's authority, default port omitted), hostname-routed edges, load balancers and proxies no longer reject them.
